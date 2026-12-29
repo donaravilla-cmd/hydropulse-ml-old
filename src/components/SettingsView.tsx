@@ -376,6 +376,14 @@ export function SettingsView({
             <Download className="h-3.5 w-3.5" />
             <span>Export Dataset CSV</span>
           </a>
+          <a
+            href={`/api/presentation/pptx?crop=${encodeURIComponent(crop)}`}
+            download={`HydroPulse-ML-Presentation-${crop}.pptx`}
+            className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 px-3.5 py-2 text-xs font-semibold text-white transition-colors whitespace-nowrap"
+          >
+            <Download className="h-3.5 w-3.5" />
+            <span>Download PPT (.pptx)</span>
+          </a>
 
           {confirmReset ? (
             <div className="inline-flex items-center gap-1.5">

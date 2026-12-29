@@ -22,6 +22,7 @@ import type {
   SensorReading,
 } from './src/lib/types.ts';
 import { mlPipeline, parseCsvDataset } from './server/ml/pipeline.ts';
+import { generatePresentationBuffer } from './server/presentation.ts';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -797,6 +798,28 @@ async function startServer() {
     res.setHeader('Content-Type', 'text/csv; charset=utf-8');
     res.setHeader('Content-Disposition', `attachment; filename="hydropulse-${crop}-dataset.csv"`);
     res.send(csv);
+  });
+
+  // GET /api/presentation/pptx?crop=lettuce — Generate & download editable 14-slide PowerPoint deck
+  app.get('/api/presentation/pptx', async (req, res) => {
+    try {
+      const crop: CropId = isCropId(req.query.crop) ? req.query.crop : activeCrop;
+      const buffer = await generatePresentationBuffer(crop);
+      res.setHeader(
+        'Content-Type',
+        'application/vnd.openxmlformats-officedocument.presentationml.presentation'
+      );
+      res.setHeader(
+        'Content-Disposition',
+        `attachment; filename="HydroPulse-ML-Presentation-${crop}.pptx"`
+      );
+      res.setHeader('Cache-Control', 'no-store');
+      res.send(buffer);
+    } catch (err) {
+      res.status(500).json({
+        error: err instanceof Error ? err.message : 'Failed to generate PowerPoint presentation.',
+      });
+    }
   });
 
   // GET /api/export — Full system snapshot JSON
