@@ -97,8 +97,9 @@ export function useSettings() {
 
   useEffect(() => {
     const root = document.documentElement;
-    if (settings.theme === 'dark') root.classList.add('dark');
-    else root.classList.remove('dark');
+    const isDark = settings.theme === 'dark';
+    root.classList.toggle('dark', isDark);
+    root.style.colorScheme = isDark ? 'dark' : 'light';
   }, [settings.theme]);
 
   const updateSettings = useCallback((next: AppSettings) => {

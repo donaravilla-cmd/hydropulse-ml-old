@@ -455,11 +455,11 @@ export function DashboardView({
                     <YAxis domain={['auto', 'auto']} tick={{ fontSize: 10, fill: '#64748b' }} tickLine={false} axisLine={false} />
                     <Tooltip
                       contentStyle={{
-                        backgroundColor: '#0f172a',
-                        borderColor: '#1e293b',
+                        backgroundColor: 'var(--chart-tooltip-bg)',
+                        borderColor: 'var(--chart-tooltip-border)',
                         borderRadius: '8px',
                         fontSize: '12px',
-                        color: '#f8fafc',
+                        color: 'var(--chart-tooltip-fg)',
                       }}
                     />
                     <Area

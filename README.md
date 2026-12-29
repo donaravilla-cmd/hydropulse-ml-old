@@ -4,6 +4,11 @@
 
 HydroPulse ML is a full-stack web platform for monitoring hydroponic crops (**Lettuce**, **Tomato**, and **Spinach**) in real time, evaluating crop health with a transparent scoring engine, training and comparing three machine learning models implemented from scratch in TypeScript (**SVM**, **ANN**, and **ELM**), and bridging live **Arduino Uno** or **ESP32** sensor/relay hardware.
 
+## Live Demo & Links
+
+- **Live App:** [https://hydropulse-ml.ai.studio](https://hydropulse-ml.ai.studio)
+- **GitHub Repository:** [https://github.com/donaravilla-cmd/hydropulse-ml](https://github.com/donaravilla-cmd/hydropulse-ml)
+
 ---
 
 ## Key Features

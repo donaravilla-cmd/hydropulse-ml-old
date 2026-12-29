@@ -4,7 +4,6 @@ import {
   BarChart3,
   BrainCircuit,
   Cpu,
-  Download,
   Menu,
   Moon,
   Settings,
@@ -168,14 +167,6 @@ export default function App() {
             <span>SVM · ANN · ELM</span>
             <span className="font-mono tabular-nums capitalize">{crop}</span>
           </div>
-          <a
-            href={`/api/presentation/pptx?crop=${encodeURIComponent(crop)}`}
-            download={`HydroPulse-ML-Presentation-${crop}.pptx`}
-            className="w-full inline-flex items-center justify-center gap-1.5 rounded-lg border border-slate-200 dark:border-slate-800 px-3 py-1.5 text-[11px] font-medium text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors whitespace-nowrap"
-          >
-            <Download className="h-3.5 w-3.5 text-emerald-500 shrink-0" />
-            <span>Download PPT (.pptx)</span>
-          </a>
         </div>
       </aside>
 

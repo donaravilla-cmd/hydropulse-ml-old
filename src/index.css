@@ -8,6 +8,20 @@
 }
 
 @layer base {
+  :root {
+    color-scheme: light;
+    --chart-tooltip-bg: #ffffff;
+    --chart-tooltip-border: #cbd5e1;
+    --chart-tooltip-fg: #0f172a;
+  }
+
+  .dark {
+    color-scheme: dark;
+    --chart-tooltip-bg: #0f172a;
+    --chart-tooltip-border: #1e293b;
+    --chart-tooltip-fg: #f8fafc;
+  }
+
   html {
     font-family: var(--font-sans);
     scroll-behavior: smooth;

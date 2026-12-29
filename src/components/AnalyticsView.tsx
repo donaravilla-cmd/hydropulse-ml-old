@@ -253,11 +253,11 @@ export function AnalyticsView({ crop, sensor, customThreshold, t }: AnalyticsVie
                   />
                   <Tooltip
                     contentStyle={{
-                      backgroundColor: '#0f172a',
-                      borderColor: '#1e293b',
+                      backgroundColor: 'var(--chart-tooltip-bg)',
+                      borderColor: 'var(--chart-tooltip-border)',
                       borderRadius: '8px',
                       fontSize: '12px',
-                      color: '#f8fafc',
+                      color: 'var(--chart-tooltip-fg)',
                     }}
                   />
                   <Line
@@ -316,11 +316,11 @@ export function AnalyticsView({ crop, sensor, customThreshold, t }: AnalyticsVie
                   />
                   <Tooltip
                     contentStyle={{
-                      backgroundColor: '#0f172a',
-                      borderColor: '#1e293b',
+                      backgroundColor: 'var(--chart-tooltip-bg)',
+                      borderColor: 'var(--chart-tooltip-border)',
                       borderRadius: '8px',
                       fontSize: '12px',
-                      color: '#f8fafc',
+                      color: 'var(--chart-tooltip-fg)',
                     }}
                   />
                   <Line
@@ -372,11 +372,11 @@ export function AnalyticsView({ crop, sensor, customThreshold, t }: AnalyticsVie
               <YAxis domain={[0, 100]} tick={{ fontSize: 11, fill: '#94a3b8' }} />
               <Tooltip
                 contentStyle={{
-                  backgroundColor: '#0f172a',
-                  borderColor: '#1e293b',
+                  backgroundColor: 'var(--chart-tooltip-bg)',
+                  borderColor: 'var(--chart-tooltip-border)',
                   borderRadius: '8px',
                   fontSize: '12px',
-                  color: '#f8fafc',
+                  color: 'var(--chart-tooltip-fg)',
                 }}
               />
               <Area
