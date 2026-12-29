@@ -1,0 +1,6 @@
+{
+  "name": "HydroPulse ML",
+  "description": "Smart Hydroponics Dashboard with live environmental monitoring, nutrient recommendations, remote motor controls, and real SVM, ANN, and ELM crop health prediction models.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

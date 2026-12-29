@@ -1,0 +1,238 @@
+import type { LanguageCode, TabId } from './types.ts';
+
+export interface TranslationStrings {
+  nav: Record<TabId, string>;
+  cropLabel: string;
+  livePolling: string;
+  paused: string;
+  temperature: string;
+  humidity: string;
+  phLevel: string;
+  tds: string;
+  waterLevel: string;
+  healthScore: string;
+  statusIdeal: string;
+  statusModerate: string;
+  statusCritical: string;
+  idealRange: string;
+  recommendations: string;
+  historicalTrends: string;
+  activeDevices: string;
+  manualEntry: string;
+  trainModels: string;
+  exportData: string;
+  saveSettings: string;
+  darkTheme: string;
+  lightTheme: string;
+  languageLabel: string;
+}
+
+export const LANGUAGE_OPTIONS: Array<{ code: LanguageCode; label: string }> = [
+  { code: 'en', label: 'English' },
+  { code: 'es', label: 'Español' },
+  { code: 'fr', label: 'Français' },
+  { code: 'de', label: 'Deutsch' },
+  { code: 'ja', label: '日本語' },
+  { code: 'zh', label: '中文' },
+];
+
+export const TRANSLATIONS: Record<LanguageCode, TranslationStrings> = {
+  en: {
+    nav: {
+      dashboard: 'Dashboard',
+      analytics: 'Analytics',
+      models: 'ML Models',
+      controls: 'Controls',
+      hardware: 'Hardware',
+      settings: 'Settings',
+    },
+    cropLabel: 'Active crop',
+    livePolling: 'Live feed',
+    paused: 'Paused',
+    temperature: 'Temperature',
+    humidity: 'Humidity',
+    phLevel: 'pH Level',
+    tds: 'TDS Nutrients',
+    waterLevel: 'Water Level',
+    healthScore: 'Health Score',
+    statusIdeal: 'Ideal',
+    statusModerate: 'Moderate',
+    statusCritical: 'Critical',
+    idealRange: 'Optimal',
+    recommendations: 'Nutrient Recommendations',
+    historicalTrends: 'Historical Trends',
+    activeDevices: 'Active Devices',
+    manualEntry: 'Manual Sensor Entry',
+    trainModels: 'Train Models',
+    exportData: 'Export Data',
+    saveSettings: 'Save Settings',
+    darkTheme: 'Dark',
+    lightTheme: 'Light',
+    languageLabel: 'Interface Language',
+  },
+  es: {
+    nav: {
+      dashboard: 'Panel',
+      analytics: 'Analítica',
+      models: 'Modelos ML',
+      controls: 'Controles',
+      hardware: 'Hardware',
+      settings: 'Ajustes',
+    },
+    cropLabel: 'Cultivo activo',
+    livePolling: 'En vivo',
+    paused: 'Pausado',
+    temperature: 'Temperatura',
+    humidity: 'Humedad',
+    phLevel: 'Nivel de pH',
+    tds: 'Nutrientes TDS',
+    waterLevel: 'Nivel de Agua',
+    healthScore: 'Índice de Salud',
+    statusIdeal: 'Ideal',
+    statusModerate: 'Moderado',
+    statusCritical: 'Crítico',
+    idealRange: 'Óptimo',
+    recommendations: 'Recomendaciones de Nutrientes',
+    historicalTrends: 'Tendencias Históricas',
+    activeDevices: 'Equipos Activos',
+    manualEntry: 'Entrada Manual',
+    trainModels: 'Entrenar Modelos',
+    exportData: 'Exportar Datos',
+    saveSettings: 'Guardar Ajustes',
+    darkTheme: 'Oscuro',
+    lightTheme: 'Claro',
+    languageLabel: 'Idioma de la Interfaz',
+  },
+  fr: {
+    nav: {
+      dashboard: 'Tableau',
+      analytics: 'Analytique',
+      models: 'Modèles ML',
+      controls: 'Contrôles',
+      hardware: 'Matériel',
+      settings: 'Paramètres',
+    },
+    cropLabel: 'Culture active',
+    livePolling: 'En direct',
+    paused: 'En pause',
+    temperature: 'Température',
+    humidity: 'Humidité',
+    phLevel: 'Niveau pH',
+    tds: 'Nutriments TDS',
+    waterLevel: "Niveau d'eau",
+    healthScore: 'Score Santé',
+    statusIdeal: 'Idéal',
+    statusModerate: 'Modéré',
+    statusCritical: 'Critique',
+    idealRange: 'Optimal',
+    recommendations: 'Recommandations Nutritives',
+    historicalTrends: 'Tendances Historiques',
+    activeDevices: 'Appareils Actifs',
+    manualEntry: 'Saisie Manuelle',
+    trainModels: 'Entraîner',
+    exportData: 'Exporter',
+    saveSettings: 'Enregistrer',
+    darkTheme: 'Sombre',
+    lightTheme: 'Clair',
+    languageLabel: "Langue de l'interface",
+  },
+  de: {
+    nav: {
+      dashboard: 'Übersicht',
+      analytics: 'Analysen',
+      models: 'ML-Modelle',
+      controls: 'Steuerung',
+      hardware: 'Hardware',
+      settings: 'Einstellungen',
+    },
+    cropLabel: 'Aktive Kultur',
+    livePolling: 'Live-Daten',
+    paused: 'Pausiert',
+    temperature: 'Temperatur',
+    humidity: 'Luftfeuchtigkeit',
+    phLevel: 'pH-Wert',
+    tds: 'TDS Nährstoffe',
+    waterLevel: 'Wasserstand',
+    healthScore: 'Gesundheitswert',
+    statusIdeal: 'Ideal',
+    statusModerate: 'Mittel',
+    statusCritical: 'Kritisch',
+    idealRange: 'Optimal',
+    recommendations: 'Nährstoffempfehlungen',
+    historicalTrends: 'Verlaufstrends',
+    activeDevices: 'Aktive Geräte',
+    manualEntry: 'Manuelle Eingabe',
+    trainModels: 'Modelle trainieren',
+    exportData: 'Daten exportieren',
+    saveSettings: 'Speichern',
+    darkTheme: 'Dunkel',
+    lightTheme: 'Hell',
+    languageLabel: 'Sprache',
+  },
+  ja: {
+    nav: {
+      dashboard: 'ダッシュボード',
+      analytics: '分析',
+      models: 'MLモデル',
+      controls: '機器制御',
+      hardware: 'ハードウェア',
+      settings: '設定',
+    },
+    cropLabel: '選択中の作物',
+    livePolling: 'リアルタイム',
+    paused: '一時停止',
+    temperature: '温度',
+    humidity: '湿度',
+    phLevel: 'pH値',
+    tds: 'TDS 濃度',
+    waterLevel: '水位',
+    healthScore: '健康スコア',
+    statusIdeal: '理想',
+    statusModerate: '注意',
+    statusCritical: '危険',
+    idealRange: '適正範囲',
+    recommendations: '養液アドバイス',
+    historicalTrends: '履歴トレンド',
+    activeDevices: '稼働機器',
+    manualEntry: '手動データ入力',
+    trainModels: 'モデル学習',
+    exportData: 'データ出力',
+    saveSettings: '設定を保存',
+    darkTheme: 'ダーク',
+    lightTheme: 'ライト',
+    languageLabel: '表示言語',
+  },
+  zh: {
+    nav: {
+      dashboard: '监控总览',
+      analytics: '数据分析',
+      models: 'ML 模型',
+      controls: '设备控制',
+      hardware: '硬件连接',
+      settings: '系统设置',
+    },
+    cropLabel: '当前作物',
+    livePolling: '实时监测',
+    paused: '已暂停',
+    temperature: '温度',
+    humidity: '湿度',
+    phLevel: 'pH 酸碱度',
+    tds: 'TDS 营养液',
+    waterLevel: '水位',
+    healthScore: '健康评分',
+    statusIdeal: '理想',
+    statusModerate: '一般',
+    statusCritical: '警告',
+    idealRange: '最佳范围',
+    recommendations: '营养液调节建议',
+    historicalTrends: '历史趋势',
+    activeDevices: '运行中设备',
+    manualEntry: '手动录入数据',
+    trainModels: '训练模型',
+    exportData: '导出数据',
+    saveSettings: '保存设置',
+    darkTheme: '深色',
+    lightTheme: '浅色',
+    languageLabel: '界面语言',
+  },
+};
